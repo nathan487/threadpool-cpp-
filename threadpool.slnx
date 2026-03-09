@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="threadpool/threadpool.vcxproj" Id="3b6f4694-b577-470a-a987-79a834c89e87" />
+</Solution>
